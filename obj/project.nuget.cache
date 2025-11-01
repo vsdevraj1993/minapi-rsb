@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "RjIAnGnu9UE=",
+  "success": true,
+  "projectFilePath": "D:\\projects\\gitdemo\\gitdemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vsdev\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.0\\microsoft.aspnetcore.openapi.9.0.0.nupkg.sha512",
+    "C:\\Users\\vsdev\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\vsdev\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\9.0.0\\swashbuckle.aspnetcore.swaggerui.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
